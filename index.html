@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Printline — Privacy Policy | سياسة الخصوصية</title>
+    <title>Printline — Privacy Policy | سياسة الخصوصية | Politique de confidentialité</title>
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
             background-color: #F8FAFC;
             color: #0F172A;
         }
-        [dir="rtl"] body, [dir="rtl"] .lang-ar {
+        .lang-ar {
             font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
         }
         .brand-gradient {
@@ -24,29 +24,32 @@
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-blue-600 selection:text-white">
 
-    <!-- Top Navigation Bar -->
-    <header class="brand-gradient text-white shadow-md sticky top-0 z-30">
+    <!-- Top Navigation Bar (locked LTR so logo & language buttons never jump) -->
+    <header class="brand-gradient text-white shadow-md sticky top-0 z-30" dir="ltr">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-3">
-            <div class="flex items-center gap-3" dir="ltr">
-                <div class="w-10 h-10 rounded-xl bg-slate-900/40 border border-sky-400/60 flex items-center justify-center shadow-inner">
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 shrink-0 rounded-xl bg-slate-900/40 border border-sky-400/60 flex items-center justify-center shadow-inner">
                     <svg class="w-6 h-6 text-sky-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
                     </svg>
                 </div>
-                <div>
+                <div class="min-w-0">
                     <div class="text-lg sm:text-xl font-bold tracking-tight leading-none">
                         <span>Print</span><span class="text-sky-300">line</span>
                     </div>
-                    <p id="headerSubtitle" class="text-xs text-blue-100 mt-0.5">Official Privacy Policy • OmarTeam</p>
+                    <p id="headerSubtitle" class="text-xs text-blue-100 mt-0.5 truncate">Official Privacy Policy • OmarTeam</p>
                 </div>
             </div>
 
-            <!-- Language Switcher -->
-            <div class="flex items-center bg-slate-900/30 p-1 rounded-xl border border-white/15" dir="ltr">
-                <button id="btnLangEn" type="button" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-blue-900 shadow-sm">
-                    English
+            <!-- Fixed-Position Language Switcher -->
+            <div class="flex items-center shrink-0 bg-slate-900/30 p-1 rounded-xl border border-white/15">
+                <button id="btnLangEn" type="button" class="w-12 sm:w-16 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-all bg-white text-blue-900 shadow-sm">
+                    EN
                 </button>
-                <button id="btnLangAr" type="button" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:text-white">
+                <button id="btnLangFr" type="button" class="w-12 sm:w-16 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-all text-blue-100 hover:text-white">
+                    FR
+                </button>
+                <button id="btnLangAr" type="button" class="w-14 sm:w-16 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-all text-blue-100 hover:text-white lang-ar">
                     العربية
                 </button>
             </div>
@@ -54,11 +57,10 @@
     </header>
 
     <!-- Main Content Container -->
-    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8">
+    <main id="mainContent" class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-8" dir="ltr">
 
         <!-- ==================== ENGLISH VERSION ==================== -->
         <article id="contentEn" class="space-y-6" dir="ltr">
-            <!-- Hero Summary Card -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
                 <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold mb-3 border border-blue-200">
                     <span>🔒 Google Play Compliant Policy</span>
@@ -78,7 +80,6 @@
                 </p>
             </div>
 
-            <!-- Section 1: Documents & Local Printing -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm">1</span>
@@ -94,7 +95,6 @@
                 </ul>
             </section>
 
-            <!-- Section 2: Permissions Used -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center text-sm">2</span>
@@ -128,7 +128,6 @@
                 </div>
             </section>
 
-            <!-- Section 3: Device Identifier & Licensing -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-sm">3</span>
@@ -143,7 +142,6 @@
                 </ul>
             </section>
 
-            <!-- Section 4: No Ads, No Advertising ID & Official Google Play Services -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center text-sm">4</span>
@@ -169,7 +167,6 @@
                 </p>
             </section>
 
-            <!-- Section 5: Optional Diagnostics, Daily Print Summary & Data Safety -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center text-sm">5</span>
@@ -187,7 +184,6 @@
                 </ul>
             </section>
 
-            <!-- Section 6: Children's Privacy & Data Security -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm">6</span>
@@ -200,7 +196,152 @@
                     <strong>Trademark Disclaimer:</strong> Printline is an independent software utility developed by <strong>OmarTeam</strong> and is not affiliated with, endorsed, or sponsored by any printer manufacturer (including Canon Inc., Seiko Epson Corporation, HP Inc., Samsung Electronics Co., Ltd., or others). All product and brand names are trademarks of their respective owners and are used strictly to indicate hardware compatibility.
                 </div>
                 <p class="mt-4 text-sm text-slate-700">
-                    <strong>Contact Us:</strong> If you have any questions about this Privacy Policy or wish to request deletion of a submitted Beta diagnostic report, please reach out via our GitHub page at
+                    <strong>Supported Printers &amp; Contact:</strong> Check the full list of compatible models at
+                    <a href="https://omarb1989.github.io/printers.html" class="text-blue-600 hover:underline font-medium">Supported Printers</a>, or contact us via GitHub at
+                    <a href="https://github.com/omarb1989" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">github.com/omarb1989</a>.
+                </p>
+            </section>
+        </article>
+
+        <!-- ==================== FRENCH VERSION ==================== -->
+        <article id="contentFr" class="space-y-6 hidden" dir="ltr">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
+                <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold mb-3 border border-blue-200">
+                    <span>🔒 Conforme aux règles Google Play</span>
+                    <span>•</span>
+                    <span>100 % sans publicité</span>
+                    <span>•</span>
+                    <span>Package : com.omarteam.printline</span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+                    Politique de confidentialité de Printline
+                </h1>
+                <p class="text-sm text-slate-500 mt-1">
+                    <strong>Dernière mise à jour :</strong> 25 décembre 2026 &nbsp;|&nbsp; <strong>Développeur :</strong> OmarTeam
+                </p>
+                <p class="mt-4 text-slate-700 leading-relaxed text-sm sm:text-base">
+                    <strong>Printline</strong> est un utilitaire d'impression locale directe, sans publicité, développé par <strong>OmarTeam</strong> pour Android. Nous respectons votre vie privée : <strong>tout le rendu des documents, la rastérisation des photos et l'envoi à l'imprimante s'effectuent à 100 % localement sur votre appareil et votre réseau local</strong>, sans téléverser vos fichiers sur un serveur cloud externe et sans aucune publicité tierce.
+                </p>
+            </div>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm">1</span>
+                    <span>Documents, photos et traitement local d'impression</span>
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Lorsque vous sélectionnez une photo, un document PDF ou un fichier <code>.prn</code> dans Printline — ou imprimez depuis une autre application via le <strong>service d'impression système Android Printline</strong> — vos fichiers sont traités uniquement dans la mémoire locale et le cache temporaire de l'appareil (<code>cacheDir</code>).
+                </p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
+                    <li><strong>Aucun envoi vers le cloud :</strong> vos photos et documents PDF ne sont jamais téléversés, transmis ou stockés sur un serveur distant d'OmarTeam ou de tiers.</li>
+                    <li><strong>Transfert matériel direct :</strong> les données d'impression sont envoyées directement à votre imprimante via votre routeur Wi-Fi local / Wi-Fi Direct (IPP 631, RAW 9100 ou LPR 515), Bluetooth ou câble USB OTG direct.</li>
+                    <li><strong>Nettoyage automatique du cache :</strong> les fichiers temporaires sont supprimés automatiquement dès la fin ou l'annulation de l'impression.</li>
+                </ul>
+            </section>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center text-sm">2</span>
+                    <span>Autorisations demandées et leur utilité</span>
+                </h2>
+                <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-semibold text-slate-900">Wi-Fi et réseau local</div>
+                        <p class="text-slate-600 text-xs mt-1">
+                            Utilisé exclusivement pour découvrir votre imprimante sur votre réseau Wi-Fi local ou Wi-Fi Direct (mDNS/IPP/TCP) et lui envoyer les données d'impression.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-semibold text-slate-900">USB Host / USB OTG</div>
+                        <p class="text-slate-600 text-xs mt-1">
+                            Utilisé pour communiquer directement avec les imprimantes USB reliées par câble OTG.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-semibold text-slate-900">Service au premier plan &amp; WakeLock</div>
+                        <p class="text-slate-600 text-xs mt-1">
+                            Garantit l'achèvement fiable des impressions multipages et système sans interruption par Android.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="font-semibold text-slate-900">Notifications (Android 13+)</div>
+                        <p class="text-slate-600 text-xs mt-1">
+                            Affiche la progression en temps réel pendant l'envoi d'une tâche vers l'imprimante.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-sm">3</span>
+                    <span>Identifiant d'appareil, quota gratuit quotidien et licence Pro</span>
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Pour gérer votre quota quotidien gratuit sans publicité (5 impressions par jour) et vérifier les codes d'activation hors ligne de <strong>Printline Pro</strong>, l'application calcule localement un hachage SHA-256 non réversible de 8 caractères (<code>XXXX-XXXX</code>) dérivé de l'<code>ANDROID_ID</code> de l'appareil.
+                </p>
+                <ul class="mt-2 space-y-1.5 text-sm text-slate-600 list-disc pl-5">
+                    <li>Cet identifiant court ne permet pas de remonter à votre identité personnelle, numéro de téléphone ou numéro de série matériel.</li>
+                    <li>Le quota et l'état de licence sont stockés localement sur votre appareil (SharedPreferences et sauvegarde automatique Android).</li>
+                </ul>
+            </section>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center text-sm">4</span>
+                    <span>Sans publicité, sans identifiant publicitaire et services Google Play</span>
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Printline est <strong>100 % sans publicité</strong> et n'intègre aucun SDK publicitaire ni bibliothèque de suivi. L'application utilise uniquement les services officiels Google Play pour les achats optionnels et les avis :
+                </p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
+                    <li>
+                        <strong>Zéro publicité et zéro <code>AD_ID</code> :</strong> l'autorisation <code>com.google.android.gms.permission.AD_ID</code> est explicitement supprimée du manifeste de l'application.
+                    </li>
+                    <li>
+                        <strong>Google Play Billing :</strong> utilisé uniquement pour l'achat optionnel unique (<code>printline_pro_lifetime</code>) et la restauration sécurisée via Google Play. Nous n'avons jamais accès à vos données bancaires.
+                    </li>
+                    <li>
+                        <strong>Google Play In-App Review :</strong> utilisé de manière optionnelle pour afficher la fenêtre officielle d'évaluation sans collecter de données personnelles.
+                    </li>
+                </ul>
+                <p class="mt-3 text-xs sm:text-sm text-slate-500">
+                    Politique de confidentialité de Google :
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">https://policies.google.com/privacy</a>
+                </p>
+            </section>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center text-sm">5</span>
+                    <span>Diagnostics optionnels, résumé quotidien et sécurité des données</span>
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Pour mesurer la fiabilité globale d'impression et améliorer la compatibilité des imprimantes (y compris les familles en phase <strong>Beta</strong>), Printline propose des compteurs quotidiens anonymes légers et des rapports de diagnostic déclenchés par l'utilisateur :
+                </p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
+                    <li><strong>Résumé quotidien anonyme d'impression (optionnel, compteurs uniquement) :</strong> une seule fois par jour UTC terminé, Printline peut envoyer un résumé anonyme contenant uniquement le nombre agrégé de tâches (total, réussies, échouées et annulées par série d'imprimante), la version de l'app, le modèle d'appareil, le niveau API Android et un identifiant d'installation aléatoire via <strong>HTTPS (TLS)</strong>. Il n'inclut jamais de photos, documents, noms de fichiers, adresses IP ou journaux. Vous pouvez le désactiver à tout moment dans <strong>Menu ⋮ → À propos de Printline</strong> (la désactivation efface immédiatement tout compteur local non envoyé).</li>
+                    <li><strong>Diagnostics Beta détaillés (strictement à l'initiative de l'utilisateur) :</strong> les rapports détaillés et journaux de connexion ne sont jamais envoyés automatiquement ; ils ne sont transmis que lorsque vous choisissez le résultat et appuyez sur <strong>« Envoyer le résultat au développeur »</strong>.</li>
+                    <li><strong>Données techniques uniquement :</strong> les rapports envoyés manuellement contiennent uniquement la version de l'app, le modèle d'appareil, la série/le modèle d'imprimante, le <code>VID:PID</code> USB, le mode/protocole de connexion, le type de tâche, votre note éventuelle et un court journal assaini.</li>
+                    <li><strong>Masquage automatique :</strong> avant tout envoi, les adresses IP privées (<code>192.168.x.x</code>, <code>10.x.x.x</code>) et chemins locaux (<code>content://</code>, <code>/storage/</code>) sont automatiquement remplacés par <code>&lt;LAN_IP&gt;</code> et <code>&lt;LOCAL_PATH&gt;</code>.</li>
+                    <li><strong>Chiffrement en transit et non-partage :</strong> toutes les données sont chiffrées via <strong>HTTPS (TLS)</strong> vers le point de réception exclusif d'OmarTeam et ne sont jamais vendues ni partagées avec des tiers.</li>
+                </ul>
+            </section>
+
+            <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+                <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm">6</span>
+                    <span>Confidentialité des enfants, mentions légales et contact</span>
+                </h2>
+                <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Printline ne collecte sciemment aucune donnée personnelle auprès des enfants de moins de 13 ans.
+                </p>
+                <div class="mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-600">
+                    <strong>Avertissement sur les marques :</strong> Printline est un utilitaire indépendant développé par <strong>OmarTeam</strong> et n'est ni affilié, ni approuvé, ni sponsorisé par aucun fabricant d'imprimantes (Canon, Epson, HP, Samsung, Brother, Pantum ou autres). Toutes les marques appartiennent à leurs propriétaires respectifs et servent uniquement à indiquer la compatibilité matérielle.
+                </div>
+                <p class="mt-4 text-sm text-slate-700">
+                    <strong>Imprimantes compatibles et contact :</strong> consultez la liste complète sur
+                    <a href="https://omarb1989.github.io/printers.html" class="text-blue-600 hover:underline font-medium">Imprimantes compatibles</a>, ou contactez-nous sur GitHub :
                     <a href="https://github.com/omarb1989" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">github.com/omarb1989</a>.
                 </p>
             </section>
@@ -208,7 +349,6 @@
 
         <!-- ==================== ARABIC VERSION (RTL) ==================== -->
         <article id="contentAr" class="space-y-6 hidden lang-ar" dir="rtl">
-            <!-- Hero Summary Card -->
             <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200">
                 <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold mb-3 border border-blue-200">
                     <span>🔒 متوافقة مع سياسات Google Play</span>
@@ -228,7 +368,6 @@
                 </p>
             </div>
 
-            <!-- Section 1 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm">1</span>
@@ -244,7 +383,6 @@
                 </ul>
             </section>
 
-            <!-- Section 2 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center text-sm">2</span>
@@ -278,7 +416,6 @@
                 </div>
             </section>
 
-            <!-- Section 3 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center text-sm">3</span>
@@ -293,7 +430,6 @@
                 </ul>
             </section>
 
-            <!-- Section 4 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center text-sm">4</span>
@@ -319,7 +455,6 @@
                 </p>
             </section>
 
-            <!-- Section 5 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center text-sm">5</span>
@@ -337,7 +472,6 @@
                 </ul>
             </section>
 
-            <!-- Section 6 -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm">6</span>
@@ -350,7 +484,8 @@
                     <strong>إخلاء مسؤولية العلامات التجارية:</strong> تطبيق Printline هو أداة برمجية مستقلة مطورة بواسطة <strong>OmarTeam</strong>، وهو غير تابع لأي شركة مصنّعة للطابعات (بما فيها Canon وEpson وHP وSamsung وغيرها) ولا معتمد أو مرخص من قبلها. جميع العلامات التجارية المذكورة ملك لأصحابها وتُستخدم حصراً للإشارة إلى توافق الأجهزة.
                 </div>
                 <p class="mt-4 text-sm text-slate-700">
-                    <strong>للتواصل والاستفسار:</strong> في حال وجود أي استفسار حول سياسة الخصوصية أو رغبتك في طلب حذف تقرير تشخيصي أرسلته سابقاً، يمكنك التواصل معنا عبر صفحة المطور على GitHub:
+                    <strong>الطابعات المدعومة والتواصل:</strong> اطّلع على القائمة الكاملة في
+                    <a href="https://omarb1989.github.io/printers.html" class="text-blue-600 hover:underline font-medium">قائمة الطابعات المدعومة</a>، أو تواصل معنا عبر GitHub:
                     <a href="https://github.com/omarb1989" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium" dir="ltr">github.com/omarb1989</a>
                 </p>
             </section>
@@ -359,8 +494,8 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-slate-200 py-5 mt-8">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500" dir="ltr">
+    <footer class="bg-white border-t border-slate-200 py-5 mt-8" dir="ltr">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
             <span>© 2026 OmarTeam • Printline Direct Engine</span>
             <div class="flex items-center gap-3">
                 <a href="https://omarb1989.github.io/printers.html" class="text-blue-600 hover:underline font-medium">Supported Printers</a>
@@ -372,39 +507,50 @@
 
     <script>
         (function () {
-            const btnEn = document.getElementById('btnLangEn');
-            const btnAr = document.getElementById('btnLangAr');
-            const contentEn = document.getElementById('contentEn');
-            const contentAr = document.getElementById('contentAr');
+            const buttons = {
+                en: document.getElementById('btnLangEn'),
+                fr: document.getElementById('btnLangFr'),
+                ar: document.getElementById('btnLangAr')
+            };
+            const panels = {
+                en: document.getElementById('contentEn'),
+                fr: document.getElementById('contentFr'),
+                ar: document.getElementById('contentAr')
+            };
+            const subtitles = {
+                en: 'Official Privacy Policy • OmarTeam',
+                fr: 'Politique de confidentialité officielle • OmarTeam',
+                ar: 'سياسة الخصوصية الرسمية • OmarTeam'
+            };
+            const mainContent = document.getElementById('mainContent');
             const headerSubtitle = document.getElementById('headerSubtitle');
 
+            const ACTIVE_CLS = 'bg-white text-blue-900 shadow-sm';
+            const INACTIVE_CLS = 'text-blue-100 hover:text-white';
+
             function setLanguage(lang) {
-                const isAr = lang === 'ar';
-                document.documentElement.lang = isAr ? 'ar' : 'en';
-                document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+                const active = panels[lang] ? lang : 'en';
+                document.documentElement.lang = active;
+                mainContent.dir = active === 'ar' ? 'rtl' : 'ltr';
+                headerSubtitle.textContent = subtitles[active];
 
-                if (isAr) {
-                    contentEn.classList.add('hidden');
-                    contentAr.classList.remove('hidden');
-                    headerSubtitle.textContent = 'سياسة الخصوصية الرسمية • OmarTeam';
-                    btnAr.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-blue-900 shadow-sm';
-                    btnEn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:text-white';
-                } else {
-                    contentAr.classList.add('hidden');
-                    contentEn.classList.remove('hidden');
-                    headerSubtitle.textContent = 'Official Privacy Policy • OmarTeam';
-                    btnEn.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-blue-900 shadow-sm';
-                    btnAr.className = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-blue-100 hover:text-white';
-                }
+                ['en', 'fr', 'ar'].forEach(function (code) {
+                    const isCurrent = code === active;
+                    panels[code].classList.toggle('hidden', !isCurrent);
+                    const base = (code === 'ar' ? 'w-14 sm:w-16 lang-ar' : 'w-12 sm:w-16') +
+                        ' py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-center transition-all ';
+                    buttons[code].className = base + (isCurrent ? ACTIVE_CLS : INACTIVE_CLS);
+                });
             }
 
-            btnEn.addEventListener('click', function () { setLanguage('en'); });
-            btnAr.addEventListener('click', function () { setLanguage('ar'); });
+            buttons.en.addEventListener('click', function () { setLanguage('en'); });
+            buttons.fr.addEventListener('click', function () { setLanguage('fr'); });
+            buttons.ar.addEventListener('click', function () { setLanguage('ar'); });
 
-            // فتح الصفحة بلغة متصفح المستخدم تلقائياً
-            if ((navigator.language || '').toLowerCase().startsWith('ar')) {
-                setLanguage('ar');
-            }
+            const navLang = (navigator.language || '').toLowerCase();
+            if (navLang.startsWith('ar')) setLanguage('ar');
+            else if (navLang.startsWith('fr')) setLanguage('fr');
+            else setLanguage('en');
         })();
     </script>
 </body>
