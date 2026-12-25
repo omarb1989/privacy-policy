@@ -71,7 +71,7 @@
                     Privacy Policy for Printline
                 </h1>
                 <p class="text-sm text-slate-500 mt-1">
-                    <strong>Last Updated:</strong> November 26, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> OmarTeam
+                    <strong>Last Updated:</strong> December 25, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> OmarTeam
                 </p>
                 <p class="mt-4 text-slate-700 leading-relaxed text-sm sm:text-base">
                     <strong>Printline</strong> ("we", "our", or "the App") is an ad-free, direct local printing utility developed by <strong>OmarTeam</strong> for Android devices. We respect your privacy and designed Printline so that <strong>all document rendering, photo rasterization, and print streaming happen 100% locally on your device and local network</strong> without uploading your files to any external cloud server and without serving third-party advertisements.
@@ -89,7 +89,7 @@
                 </p>
                 <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
                     <li><strong>Zero Cloud Uploads:</strong> Your photos and PDF documents are never uploaded, transmitted, or stored on any remote server owned by OmarTeam or third parties.</li>
-                    <li><strong>Direct Hardware Transfer:</strong> Print data is transmitted directly from your phone to your printer over your local Wi-Fi router / Wi-Fi Direct (via IPP port 631, RAW port 9100, or LPR port 515) or via a direct USB OTG cable.</li>
+                    <li><strong>Direct Hardware Transfer:</strong> Print data is transmitted directly from your phone to your printer over your local Wi-Fi router / Wi-Fi Direct (via IPP port 631, RAW port 9100, or LPR port 515), Bluetooth, or a direct USB OTG cable.</li>
                     <li><strong>Automatic Cache Cleanup:</strong> Temporary raster files created during a print job are automatically deleted from your device cache immediately after the print job finishes or is canceled.</li>
                 </ul>
             </section>
@@ -169,20 +169,21 @@
                 </p>
             </section>
 
-            <!-- Section 5: Optional Beta Printer Diagnostics & Data Safety -->
+            <!-- Section 5: Optional Diagnostics, Daily Print Summary & Data Safety -->
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center text-sm">5</span>
-                    <span>Optional Beta Printer Diagnostics &amp; Data Safety</span>
+                    <span>Optional Diagnostics, Daily Print Summary &amp; Data Safety</span>
                 </h2>
                 <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-                    For printer families currently marked as <strong>Beta</strong> (such as newly added Canon, Epson, HP, and Samsung models undergoing field testing), users may <strong>optionally</strong> submit a print test result to help OmarTeam verify hardware compatibility and resolve printing defects.
+                    To monitor overall printing reliability and improve compatibility across printer models (including <strong>Beta</strong> printer families undergoing field testing), Printline offers lightweight anonymous daily counters and user-initiated diagnostic reports:
                 </p>
                 <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
-                    <li><strong>Strictly User-Initiated (Optional):</strong> No diagnostic report is sent automatically in the background. Data is transmitted only when you explicitly choose a print outcome and tap <strong>"Send Result to Developer"</strong>.</li>
-                    <li><strong>Technical Diagnostics Only:</strong> Reports include only app version, Android API level and device model, selected printer series, detected model name, USB <code>VID:PID</code>, connection mode and protocol, job type, your chosen print result, any optional note you type, and a short sanitized connection log.</li>
+                    <li><strong>Anonymous Daily Print Summary (Optional, Counts Only):</strong> Once per completed UTC day, Printline may transmit a compact anonymous summary containing only aggregate job counters (total, succeeded, failed, and canceled counts per printer series), app version, device model, Android API level, and a random app-scoped installation ID over <strong>HTTPS (TLS)</strong> to measure print reliability. It never includes photos, documents, file names, IP addresses, or logs. You can turn this off at any time in <strong>Menu ⋮ → About Printline</strong> (turning it off immediately clears any unsent local counters).</li>
+                    <li><strong>Detailed Beta Diagnostics (Strictly User-Initiated):</strong> Detailed diagnostic reports and connection logs are never sent automatically in the background; they are transmitted only when you explicitly choose a print outcome and tap <strong>"Send Result to Developer"</strong>.</li>
+                    <li><strong>Technical Diagnostics Only:</strong> User-submitted reports include only app version, Android API level and device model, selected printer series, detected model name, USB <code>VID:PID</code>, connection mode and protocol, job type, your chosen print result, any optional note you type, and a short sanitized connection log.</li>
                     <li><strong>Automatic Privacy Masking:</strong> Before leaving your device, local private IPv4 addresses (<code>192.168.x.x</code>, <code>10.x.x.x</code>, <code>172.16–31.x.x</code>) and local file paths (<code>content://</code>, <code>/storage/</code>, <code>/data/</code>) are automatically replaced with <code>&lt;LAN_IP&gt;</code> and <code>&lt;LOCAL_PATH&gt;</code>. Your printed photos, PDFs, and Wi-Fi credentials are never collected.</li>
-                    <li><strong>Encrypted in Transit &amp; Not Shared:</strong> Submitted reports are encrypted in transit over <strong>HTTPS (TLS)</strong> exclusively to OmarTeam's developer feedback endpoint for troubleshooting and compatibility verification, and are never sold or shared with third-party data brokers. If submitted while offline (e.g., during a Wi-Fi Direct session), the report is temporarily queued locally on your device and delivered once internet access is restored.</li>
+                    <li><strong>Encrypted in Transit &amp; Not Shared:</strong> All submitted diagnostics and daily summaries are encrypted in transit over <strong>HTTPS (TLS)</strong> exclusively to OmarTeam's developer endpoint for troubleshooting and reliability measurement, and are never sold or shared with third-party data brokers. If submitted while offline (e.g., during a Wi-Fi Direct session), data is temporarily queued locally on your device and delivered once internet access is restored.</li>
                 </ul>
             </section>
 
@@ -220,7 +221,7 @@
                     سياسة الخصوصية لتطبيق Printline
                 </h1>
                 <p class="text-sm text-slate-500 mt-1">
-                    <strong>آخر تحديث:</strong> 26 نوفمبر 2026 &nbsp;|&nbsp; <strong>المطور:</strong> OmarTeam
+                    <strong>آخر تحديث:</strong> 25 ديسمبر 2026 &nbsp;|&nbsp; <strong>المطور:</strong> OmarTeam
                 </p>
                 <p class="mt-4 text-slate-700 leading-relaxed text-sm sm:text-base">
                     تطبيق <strong>Printline</strong> هو أداة طباعة محلية مباشرة وخالية من الإعلانات مطورة بواسطة <strong>OmarTeam</strong> لأجهزة أندرويد. نحن نحترم خصوصيتك بالكامل؛ ولذلك صُمم التطبيق بحيث تتم <strong>جميع عمليات معالجة الصور ومستندات PDF وتحويلها للطباعة محلياً بنسبة 100% داخل هاتفك وعبر شبكتك المحلية فقط</strong> دون رفع أي ملفات أو مستندات إلى أي خادم خارجي ودون عرض أي إعلانات.
@@ -238,7 +239,7 @@
                 </p>
                 <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pr-5">
                     <li><strong>عدم رفع الملفات للسحابة:</strong> لا يتم رفع أو إرسال أو تخزين صورك أو مستنداتك على أي خوادم خارجية تابعة لنا أو لأي طرف ثالث إطلاقاً.</li>
-                    <li><strong>إرسال مباشر للطابعة:</strong> تنتقل بيانات الطباعة مباشرة من هاتفك إلى طابعتك عبر راوتر الواي فاي المحلي أو Wi-Fi Direct (بروتوكولات IPP 631 أو RAW 9100 أو LPR 515) أو عبر كابل USB OTG مباشر.</li>
+                    <li><strong>إرسال مباشر للطابعة:</strong> تنتقل بيانات الطباعة مباشرة من هاتفك إلى طابعتك عبر راوتر الواي فاي المحلي أو Wi-Fi Direct (بروتوكولات IPP 631 أو RAW 9100 أو LPR 515) أو عبر البلوتوث أو كابل USB OTG مباشر.</li>
                     <li><strong>حذف تلقائي للملفات المؤقتة:</strong> يتم حذف ملفات الطباعة المؤقتة تلقائياً وفوراً من ذاكرة التخزين المؤقت للهاتف بمجرد اكتمال مهمة الطباعة أو إلغائها.</li>
                 </ul>
             </section>
@@ -322,16 +323,17 @@
             <section class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
                 <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
                     <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center text-sm">5</span>
-                    <span>بيانات التشخيص الاختيارية لطابعات Beta وأمان البيانات</span>
+                    <span>بيانات التشخيص الاختيارية، ملخص الطباعة اليومي وأمان البيانات</span>
                 </h2>
                 <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-                    بالنسبة لسلاسل الطابعات الموسومة بوضع <strong>التجربة الميدانية (Beta)</strong> (مثل طابعات Canon وEpson وHP وSamsung المضافة حديثاً)، يمكن للمستخدم <strong>اختيارياً</strong> إرسال نتيجة اختبار الطباعة لمساعدة فريق <strong>OmarTeam</strong> في التحقق من التوافق وإصلاح أي أعطال.
+                    لقياس موثوقية الطباعة وتحسين التوافق عبر مختلف الطابعات (بما فيها سلاسل <strong>التجربة الميدانية Beta</strong>)، يوفر التطبيق عدّادات يومية مجهولة اختيارية وتقارير تشخيصية بمبادرة المستخدم:
                 </p>
                 <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pr-5">
-                    <li><strong>إرسال اختياري بالكامل وبمبادرة المستخدم:</strong> لا يُرسل التطبيق أي تقرير تشخيصي تلقائياً في الخلفية؛ بل يتم الإرسال فقط عندما يختار المستخدم نتيجة الطباعة ويضغط بنفسه على زر <strong>«إرسال النتيجة للمطور»</strong>.</li>
-                    <li><strong>معلومات تقنية فقط:</strong> يقتصر التقرير على إصدار التطبيق، إصدار أندرويد وموديل الهاتف، سلسلة الطابعة وموديلها المكتشف، معرّف USB (<code dir="ltr">VID:PID</code>)، نوع الاتصال والبروتوكول، نوع مهمة الطباعة، النتيجة المختارة وأي ملاحظة اختيارية يكتبها المستخدم، مع مقتطف قصير ومعقّم من سجل الاتصال.</li>
+                    <li><strong>ملخص عدّادات الطباعة اليومية المجهولة (اختياري، أرقام فقط):</strong> مرة واحدة فقط عن كل يوم مكتمل (بتوقيت UTC)، قد يرسل التطبيق ملخصاً رقمياً خفيفاً يحتوي حصراً على عدّادات مهام الطباعة (الإجمالي، الناجحة، الفاشلة، والملغاة لكل سلسلة طابعات)، وإصدار التطبيق، وموديل الهاتف وإصدار أندرويد، ومعرّف تثبيت عشوائي خاص بالتطبيق عبر اتصال مشفر <strong>HTTPS (TLS)</strong> لقياس موثوقية الطباعة؛ ولا يتضمن أبداً أي صور أو مستندات أو أسماء ملفات أو عناوين IP أو سجلات. يمكنك إيقاف هذه الميزة في أي وقت من <strong>القائمة ⋮ ← حول Printline</strong> (ويؤدي إيقافها إلى مسح أي عدّادات محلية غير مرسلة فوراً).</li>
+                    <li><strong>التقارير التشخيصية المفصّلة (اختيارية وبمبادرة المستخدم فقط):</strong> لا يُرسل التطبيق أي تقرير تشخيصي مفصّل أو سجل اتصال تلقائياً في الخلفية؛ بل يتم إرساله فقط عندما يختار المستخدم نتيجة الطباعة ويضغط بنفسه على زر <strong>«إرسال النتيجة للمطور»</strong>.</li>
+                    <li><strong>معلومات تقنية فقط:</strong> يقتصر التقرير المُرسَل يدوياً على إصدار التطبيق، إصدار أندرويد وموديل الهاتف، سلسلة الطابعة وموديلها المكتشف، معرّف USB (<code dir="ltr">VID:PID</code>)، نوع الاتصال والبروتوكول، نوع مهمة الطباعة، النتيجة المختارة وأي ملاحظة اختيارية يكتبها المستخدم، مع مقتطف قصير ومعقّم من سجل الاتصال.</li>
                     <li><strong>تعقيم تلقائي للخصوصية:</strong> قبل مغادرة التقرير للهاتف، تُخفى تلقائياً عناوين الشبكة المحلية الخاصة (<code dir="ltr">192.168.x.x</code> و<code dir="ltr">10.x.x.x</code>) ومسارات الملفات المحلية (<code dir="ltr">content://</code> و<code dir="ltr">/storage/</code>) وتُستبدل بـ <code dir="ltr">&lt;LAN_IP&gt;</code> و<code dir="ltr">&lt;LOCAL_PATH&gt;</code>. لا يتم أبداً جمع صورك أو مستنداتك أو كلمات مرور شبكات الواي فاي.</li>
-                    <li><strong>تشفير أثناء النقل وعدم المشاركة:</strong> تُرسل التقارير عبر اتصال مشفر <strong>HTTPS (TLS)</strong> حصرياً إلى نقطة استقبال المطور لأغراض تحسين التوافق وتشخيص الأعطال فقط، ولا تُباع أو تُشارك مع أي طرف ثالث. وفي حال الإرسال أثناء انقطاع الإنترنت (مثل وضع Wi-Fi Direct)، يُحفظ التقرير مؤقتاً على الجهاز ويُرسل تلقائياً فور عودة الاتصال.</li>
+                    <li><strong>تشفير أثناء النقل وعدم المشاركة:</strong> تُرسل جميع التقارير والملخصات اليومية عبر اتصال مشفر <strong>HTTPS (TLS)</strong> حصرياً إلى نقطة استقبال المطور لأغراض تحسين التوافق وقياس الموثوقية فقط، ولا تُباع أو تُشارك مع أي طرف ثالث. وفي حال عدم توفر الإنترنت (مثل وضع Wi-Fi Direct)، يُحفظ الإرسال مؤقتاً على الجهاز ويُرسل تلقائياً فور عودة الاتصال.</li>
                 </ul>
             </section>
 
@@ -360,7 +362,11 @@
     <footer class="bg-white border-t border-slate-200 py-5 mt-8">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500" dir="ltr">
             <span>© 2026 OmarTeam • Printline Direct Engine</span>
-            <span>Hosted on GitHub Pages • https://omarb1989.github.io/privacy-policy</span>
+            <div class="flex items-center gap-3">
+                <a href="https://omarb1989.github.io/printers.html" class="text-blue-600 hover:underline font-medium">Supported Printers</a>
+                <span>•</span>
+                <span>https://omarb1989.github.io/privacy-policy</span>
+            </div>
         </div>
     </footer>
 
